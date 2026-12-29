@@ -1,0 +1,3821 @@
+{
+ "before": {
+  "id": "sample",
+  "shareId": "iqaIhmhfThc6MQ0i",
+  "audioDir": "zbBQkf5404cbANnk",
+  "kind": "sample",
+  "title": "The Great Family Road Trip",
+  "prompt": "Tell everyone what happened on the family road trip.",
+  "createdAt": 1798540192118,
+  "expiresAt": null,
+  "status": "ready",
+  "stage": "",
+  "error": null,
+  "witnesses": [
+   {
+    "id": "mom",
+    "name": "Mom",
+    "token": "",
+    "isScripted": true
+   },
+   {
+    "id": "dad",
+    "name": "Dad",
+    "token": "",
+    "isScripted": true
+   },
+   {
+    "id": "mike",
+    "name": "Uncle Mike",
+    "token": "",
+    "isScripted": true
+   }
+  ],
+  "recordings": [
+   {
+    "id": "-_O3geeCVgs",
+    "witnessId": "mom",
+    "kind": "statement",
+    "audioUrl": "/fixtures/-_O3geeCVgs.mp3",
+    "duration": 22.008,
+    "peaks": [
+     0.02,
+     0.45,
+     1,
+     0.83,
+     0.62,
+     0.63,
+     0.35,
+     0.32,
+     0.4,
+     0.2,
+     0.23,
+     0.03,
+     0.01,
+     0.02,
+     0.47,
+     0.53,
+     0.64,
+     0.48,
+     0.35,
+     0.64,
+     0.36,
+     0.09,
+     0.03,
+     0.02,
+     0.01,
+     0.12,
+     0.82,
+     0.66,
+     0.48,
+     0.31,
+     0.62,
+     0.56,
+     0.4,
+     0.03,
+     0.02,
+     0.01,
+     0.34,
+     0.35,
+     0.47,
+     0.4,
+     0.53,
+     0.66,
+     0.49,
+     0.55,
+     0.4,
+     0.07,
+     0.02,
+     0.02,
+     0.01,
+     0.01,
+     0.01,
+     0.37,
+     0.86,
+     0.53,
+     0.35,
+     0.55,
+     0.52,
+     0.64,
+     0.62,
+     0.43,
+     0.04,
+     0.02,
+     0.01,
+     0.02,
+     0.55,
+     0.32,
+     0.36,
+     0.5,
+     0.14,
+     0.57,
+     0.53,
+     0.31,
+     0.63,
+     0.12,
+     0.12,
+     0.03,
+     0.01,
+     0.03,
+     0.73,
+     0.75,
+     0.88,
+     0.25,
+     0.25,
+     0.47,
+     0.67,
+     0.22,
+     0.02,
+     0.02,
+     0.02,
+     0.01,
+     0.57,
+     0.78,
+     0.84,
+     0.5,
+     0.4,
+     0.53,
+     0.35,
+     0.47,
+     0.63,
+     0.59,
+     0.47,
+     0.38,
+     0.46,
+     0.18,
+     0.11,
+     0.16,
+     0.03,
+     0.03,
+     0.01,
+     0.02,
+     0.78,
+     0.36,
+     0.55,
+     0.72,
+     0.65,
+     0.37,
+     0.42,
+     0.16,
+     0.5,
+     0.17
+    ],
+    "words": [
+     {
+      "text": "Oh,",
+      "start": 0.24,
+      "end": 0.64
+     },
+     {
+      "text": "I",
+      "start": 0.64,
+      "end": 0.71999997
+     },
+     {
+      "text": "remember",
+      "start": 0.71999997,
+      "end": 1.04
+     },
+     {
+      "text": "that",
+      "start": 1.04,
+      "end": 1.28
+     },
+     {
+      "text": "trip",
+      "start": 1.28,
+      "end": 1.52
+     },
+     {
+      "text": "perfectly.",
+      "start": 1.52,
+      "end": 2.32
+     },
+     {
+      "text": "It",
+      "start": 2.56,
+      "end": 2.8799999
+     },
+     {
+      "text": "rained",
+      "start": 2.8799999,
+      "end": 3.28
+     },
+     {
+      "text": "the",
+      "start": 3.28,
+      "end": 3.4399998
+     },
+     {
+      "text": "entire",
+      "start": 3.4399998,
+      "end": 3.76
+     },
+     {
+      "text": "week.",
+      "start": 3.76,
+      "end": 4.4
+     },
+     {
+      "text": "I",
+      "start": 4.72,
+      "end": 4.96
+     },
+     {
+      "text": "mean",
+      "start": 4.96,
+      "end": 5.2799997
+     },
+     {
+      "text": "every",
+      "start": 5.2799997,
+      "end": 5.44
+     },
+     {
+      "text": "single",
+      "start": 5.44,
+      "end": 5.7599998
+     },
+     {
+      "text": "day.",
+      "start": 5.7599998,
+      "end": 6.4
+     },
+     {
+      "text": "We",
+      "start": 6.64,
+      "end": 6.8799996
+     },
+     {
+      "text": "spent",
+      "start": 6.8799996,
+      "end": 7.12
+     },
+     {
+      "text": "that",
+      "start": 7.12,
+      "end": 7.3599997
+     },
+     {
+      "text": "summer",
+      "start": 7.3599997,
+      "end": 7.6
+     },
+     {
+      "text": "at",
+      "start": 7.6,
+      "end": 7.8399997
+     },
+     {
+      "text": "Myrtle",
+      "start": 7.8399997,
+      "end": 8.24
+     },
+     {
+      "text": "Beach.",
+      "start": 8.24,
+      "end": 8.879999
+     },
+     {
+      "text": "Your",
+      "start": 9.28,
+      "end": 9.599999
+     },
+     {
+      "text": "father",
+      "start": 9.599999,
+      "end": 9.84
+     },
+     {
+      "text": "was",
+      "start": 9.84,
+      "end": 10.08
+     },
+     {
+      "text": "driving",
+      "start": 10.08,
+      "end": 10.4
+     },
+     {
+      "text": "the",
+      "start": 10.4,
+      "end": 10.639999
+     },
+     {
+      "text": "whole",
+      "start": 10.639999,
+      "end": 10.8
+     },
+     {
+      "text": "way.",
+      "start": 10.8,
+      "end": 11.04
+     },
+     {
+      "text": "He",
+      "start": 11.540875,
+      "end": 11.860875
+     },
+     {
+      "text": "refused",
+      "start": 11.860875,
+      "end": 12.260876
+     },
+     {
+      "text": "to",
+      "start": 12.260876,
+      "end": 12.420876
+     },
+     {
+      "text": "ask",
+      "start": 12.420876,
+      "end": 12.660875
+     },
+     {
+      "text": "anyone",
+      "start": 12.660875,
+      "end": 12.980875
+     },
+     {
+      "text": "for",
+      "start": 12.980875,
+      "end": 13.220876
+     },
+     {
+      "text": "directions,",
+      "start": 13.220876,
+      "end": 14.020875
+     },
+     {
+      "text": "so",
+      "start": 14.180876,
+      "end": 14.420876
+     },
+     {
+      "text": "we",
+      "start": 14.420876,
+      "end": 14.580875
+     },
+     {
+      "text": "were",
+      "start": 14.580875,
+      "end": 14.740875
+     },
+     {
+      "text": "lost",
+      "start": 14.740875,
+      "end": 15.060875
+     },
+     {
+      "text": "for",
+      "start": 15.060875,
+      "end": 15.300876
+     },
+     {
+      "text": "three",
+      "start": 15.300876,
+      "end": 15.540875
+     },
+     {
+      "text": "hours.",
+      "start": 15.540875,
+      "end": 16.180876
+     },
+     {
+      "text": "Then",
+      "start": 16.500875,
+      "end": 16.740875
+     },
+     {
+      "text": "the",
+      "start": 16.740875,
+      "end": 16.900875
+     },
+     {
+      "text": "minivan",
+      "start": 16.900875,
+      "end": 17.380875
+     },
+     {
+      "text": "broke",
+      "start": 17.380875,
+      "end": 17.700874
+     },
+     {
+      "text": "down",
+      "start": 17.700874,
+      "end": 17.940876
+     },
+     {
+      "text": "right",
+      "start": 17.940876,
+      "end": 18.260876
+     },
+     {
+      "text": "outside",
+      "start": 18.260876,
+      "end": 18.580875
+     },
+     {
+      "text": "a",
+      "start": 18.580875,
+      "end": 18.820875
+     },
+     {
+      "text": "gas",
+      "start": 18.820875,
+      "end": 18.980875
+     },
+     {
+      "text": "station.",
+      "start": 18.980875,
+      "end": 19.700874
+     },
+     {
+      "text": "I",
+      "start": 20.100876,
+      "end": 20.340876
+     },
+     {
+      "text": "was",
+      "start": 20.340876,
+      "end": 20.500875
+     },
+     {
+      "text": "the",
+      "start": 20.500875,
+      "end": 20.660875
+     },
+     {
+      "text": "only",
+      "start": 20.660875,
+      "end": 20.900875
+     },
+     {
+      "text": "one",
+      "start": 20.900875,
+      "end": 21.060875
+     },
+     {
+      "text": "who",
+      "start": 21.060875,
+      "end": 21.300877
+     },
+     {
+      "text": "stayed",
+      "start": 21.300877,
+      "end": 21.540874
+     },
+     {
+      "text": "calm.",
+      "start": 21.540874,
+      "end": 21.940876
+     }
+    ],
+    "transcript": "Oh, I remember that trip perfectly. It rained the entire week. I mean every single day. We spent that summer at Myrtle Beach. Your father was driving the whole way. He refused to ask anyone for directions, so we were lost for three hours. Then the minivan broke down right outside a gas station. I was the only one who stayed calm."
+   },
+   {
+    "id": "-BA3oOD-ShE",
+    "witnessId": "dad",
+    "kind": "statement",
+    "audioUrl": "/fixtures/-BA3oOD-ShE.mp3",
+    "duration": 21.288,
+    "peaks": [
+     0.02,
+     0,
+     0.5,
+     0.54,
+     0.82,
+     0.21,
+     0.75,
+     0.8,
+     0.66,
+     0.79,
+     0.5,
+     0.79,
+     0.08,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.82,
+     0.81,
+     0.49,
+     0.72,
+     0.63,
+     0.89,
+     0.42,
+     0.6,
+     0.59,
+     0.62,
+     0.47,
+     0.03,
+     0,
+     0,
+     0,
+     0.46,
+     0.73,
+     0.53,
+     0.83,
+     0.59,
+     0.69,
+     0.05,
+     0.02,
+     0,
+     0.26,
+     0.24,
+     0.92,
+     0.35,
+     0.7,
+     0.16,
+     0.47,
+     0.7,
+     0.38,
+     0.25,
+     0.59,
+     0.63,
+     0.43,
+     0.09,
+     0,
+     0,
+     0.33,
+     1,
+     0.41,
+     0.71,
+     0.56,
+     0.58,
+     0.54,
+     0.77,
+     0.23,
+     0.01,
+     0,
+     0,
+     0,
+     0.69,
+     0.93,
+     0.57,
+     0.91,
+     0.82,
+     0.56,
+     0.82,
+     0.73,
+     0.69,
+     0.39,
+     0.72,
+     0.71,
+     0.57,
+     0.52,
+     0.28,
+     0.38,
+     0.73,
+     0.52,
+     0.47,
+     0.61,
+     0.63,
+     0.58,
+     0.1,
+     0,
+     0,
+     0.19,
+     0.53,
+     0.58,
+     0.61,
+     0.3,
+     0.5,
+     0.39,
+     0.6,
+     0.29,
+     0.04,
+     0,
+     0,
+     0,
+     0.7,
+     0.92,
+     0.63,
+     0.65,
+     0.95,
+     0.69,
+     0.61,
+     0.24,
+     0.53,
+     0.59,
+     0.02
+    ],
+    "words": [
+     {
+      "text": "That",
+      "start": 0.24,
+      "end": 0.56
+     },
+     {
+      "text": "was",
+      "start": 0.56,
+      "end": 0.71999997
+     },
+     {
+      "text": "the",
+      "start": 0.71999997,
+      "end": 0.88
+     },
+     {
+      "text": "best",
+      "start": 0.88,
+      "end": 1.12
+     },
+     {
+      "text": "vacation",
+      "start": 1.12,
+      "end": 1.52
+     },
+     {
+      "text": "we",
+      "start": 1.52,
+      "end": 1.76
+     },
+     {
+      "text": "ever",
+      "start": 1.76,
+      "end": 2
+     },
+     {
+      "text": "had.",
+      "start": 2,
+      "end": 2.56
+     },
+     {
+      "text": "There",
+      "start": 3.12,
+      "end": 3.36
+     },
+     {
+      "text": "wasn't",
+      "start": 3.36,
+      "end": 3.6799998
+     },
+     {
+      "text": "a",
+      "start": 3.6799998,
+      "end": 3.84
+     },
+     {
+      "text": "single",
+      "start": 3.84,
+      "end": 4.08
+     },
+     {
+      "text": "drop",
+      "start": 4.08,
+      "end": 4.4
+     },
+     {
+      "text": "of",
+      "start": 4.4,
+      "end": 4.56
+     },
+     {
+      "text": "rain",
+      "start": 4.56,
+      "end": 4.7999997
+     },
+     {
+      "text": "all",
+      "start": 4.7999997,
+      "end": 5.12
+     },
+     {
+      "text": "week.",
+      "start": 5.12,
+      "end": 5.68
+     },
+     {
+      "text": "We",
+      "start": 5.8399997,
+      "end": 6.08
+     },
+     {
+      "text": "went",
+      "start": 6.08,
+      "end": 6.24
+     },
+     {
+      "text": "to",
+      "start": 6.24,
+      "end": 6.3999996
+     },
+     {
+      "text": "Myrtle",
+      "start": 6.3999996,
+      "end": 6.7999997
+     },
+     {
+      "text": "Beach.",
+      "start": 6.7999997,
+      "end": 7.44
+     },
+     {
+      "text": "I",
+      "start": 7.52,
+      "end": 7.7599998
+     },
+     {
+      "text": "stopped",
+      "start": 7.7599998,
+      "end": 8.08
+     },
+     {
+      "text": "and",
+      "start": 8.08,
+      "end": 8.32
+     },
+     {
+      "text": "asked",
+      "start": 8.32,
+      "end": 8.559999
+     },
+     {
+      "text": "for",
+      "start": 8.559999,
+      "end": 8.72
+     },
+     {
+      "text": "directions",
+      "start": 8.72,
+      "end": 9.2
+     },
+     {
+      "text": "three",
+      "start": 9.2,
+      "end": 9.5199995
+     },
+     {
+      "text": "times,",
+      "start": 9.5199995,
+      "end": 10.16
+     },
+     {
+      "text": "and",
+      "start": 10.4,
+      "end": 10.559999
+     },
+     {
+      "text": "all",
+      "start": 10.559999,
+      "end": 10.8
+     },
+     {
+      "text": "three",
+      "start": 10.8,
+      "end": 11.04
+     },
+     {
+      "text": "people",
+      "start": 11.04,
+      "end": 11.36
+     },
+     {
+      "text": "were",
+      "start": 11.36,
+      "end": 11.599999
+     },
+     {
+      "text": "wrong.",
+      "start": 11.599999,
+      "end": 11.92
+     },
+     {
+      "text": "Yes,",
+      "start": 12.570937,
+      "end": 13.050938
+     },
+     {
+      "text": "the",
+      "start": 13.050938,
+      "end": 13.2109375
+     },
+     {
+      "text": "minivan",
+      "start": 13.2109375,
+      "end": 13.610937
+     },
+     {
+      "text": "broke",
+      "start": 13.610937,
+      "end": 13.930938
+     },
+     {
+      "text": "down",
+      "start": 13.930938,
+      "end": 14.170938
+     },
+     {
+      "text": "outside",
+      "start": 14.170938,
+      "end": 14.570937
+     },
+     {
+      "text": "a",
+      "start": 14.570937,
+      "end": 14.730938
+     },
+     {
+      "text": "gas",
+      "start": 14.730938,
+      "end": 14.970938
+     },
+     {
+      "text": "station,",
+      "start": 14.970938,
+      "end": 15.370937
+     },
+     {
+      "text": "which",
+      "start": 15.370937,
+      "end": 15.450937
+     },
+     {
+      "text": "I",
+      "start": 15.450937,
+      "end": 15.690937
+     },
+     {
+      "text": "admit",
+      "start": 15.690937,
+      "end": 15.930938
+     },
+     {
+      "text": "was",
+      "start": 15.930938,
+      "end": 16.170937
+     },
+     {
+      "text": "ironic.",
+      "start": 16.170937,
+      "end": 16.970938
+     },
+     {
+      "text": "And",
+      "start": 17.130938,
+      "end": 17.290937
+     },
+     {
+      "text": "I",
+      "start": 17.290937,
+      "end": 17.450937
+     },
+     {
+      "text": "stayed",
+      "start": 17.450937,
+      "end": 17.770937
+     },
+     {
+      "text": "completely",
+      "start": 17.770937,
+      "end": 18.330936
+     },
+     {
+      "text": "calm.",
+      "start": 18.330936,
+      "end": 18.970938
+     },
+     {
+      "text": "Your",
+      "start": 19.290937,
+      "end": 19.610937
+     },
+     {
+      "text": "mother",
+      "start": 19.610937,
+      "end": 19.850937
+     },
+     {
+      "text": "was",
+      "start": 19.850937,
+      "end": 20.090937
+     },
+     {
+      "text": "yelling",
+      "start": 20.090937,
+      "end": 20.490936
+     },
+     {
+      "text": "at",
+      "start": 20.490936,
+      "end": 20.650936
+     },
+     {
+      "text": "a",
+      "start": 20.650936,
+      "end": 20.810936
+     },
+     {
+      "text": "seagull.",
+      "start": 20.810936,
+      "end": 21.210938
+     }
+    ],
+    "transcript": "That was the best vacation we ever had. There wasn't a single drop of rain all week. We went to Myrtle Beach. I stopped and asked for directions three times, and all three people were wrong. Yes, the minivan broke down outside a gas station, which I admit was ironic. And I stayed completely calm. Your mother was yelling at a seagull."
+   },
+   {
+    "id": "MQlStIP1vtc",
+    "witnessId": "mike",
+    "kind": "statement",
+    "audioUrl": "/fixtures/MQlStIP1vtc.mp3",
+    "duration": 19.584,
+    "peaks": [
+     0,
+     0,
+     0.01,
+     0.88,
+     0.92,
+     1,
+     0.47,
+     0.38,
+     0.2,
+     0.19,
+     0.2,
+     0.21,
+     0.2,
+     0.01,
+     0,
+     0.43,
+     0.47,
+     0.38,
+     0.57,
+     0.27,
+     0.26,
+     0.11,
+     0.01,
+     0,
+     0,
+     0.64,
+     0.82,
+     0.28,
+     0.51,
+     0.27,
+     0.28,
+     0.46,
+     0.33,
+     0.49,
+     0.37,
+     0.45,
+     0.35,
+     0.18,
+     0.09,
+     0,
+     0.01,
+     0.53,
+     0.36,
+     0.74,
+     0.54,
+     0.3,
+     0.39,
+     0.31,
+     0.37,
+     0.14,
+     0,
+     0,
+     0,
+     0,
+     0.28,
+     0.63,
+     0.69,
+     0.65,
+     0.34,
+     0.5,
+     0.39,
+     0.45,
+     0.23,
+     0.43,
+     0.24,
+     0.57,
+     0.2,
+     0.2,
+     0.2,
+     0.01,
+     0.01,
+     0.79,
+     0.72,
+     0.5,
+     0.54,
+     0.31,
+     0.17,
+     0.23,
+     0.33,
+     0.2,
+     0,
+     0,
+     0,
+     0,
+     0.18,
+     0.89,
+     0.55,
+     0.28,
+     0,
+     0,
+     0.43,
+     0.6,
+     0.62,
+     0.69,
+     0.55,
+     0.36,
+     0.42,
+     0.17,
+     0.37,
+     0.2,
+     0.3,
+     0.32,
+     0.42,
+     0.2,
+     0,
+     0,
+     0,
+     0.01,
+     0.27,
+     0.71,
+     0.94,
+     0.4,
+     0.67,
+     0.24,
+     0.31,
+     0.24,
+     0.31,
+     0.25,
+     0.2,
+     0
+    ],
+    "words": [
+     {
+      "text": "Everybody",
+      "start": 0.56,
+      "end": 1.04
+     },
+     {
+      "text": "remembers",
+      "start": 1.04,
+      "end": 1.4399999
+     },
+     {
+      "text": "that",
+      "start": 1.4399999,
+      "end": 1.68
+     },
+     {
+      "text": "trip",
+      "start": 1.68,
+      "end": 1.92
+     },
+     {
+      "text": "wrong.",
+      "start": 1.92,
+      "end": 2.48
+     },
+     {
+      "text": "We",
+      "start": 2.48,
+      "end": 2.6399999
+     },
+     {
+      "text": "went",
+      "start": 2.6399999,
+      "end": 2.8799999
+     },
+     {
+      "text": "to",
+      "start": 2.8799999,
+      "end": 2.96
+     },
+     {
+      "text": "the",
+      "start": 2.96,
+      "end": 3.12
+     },
+     {
+      "text": "Outer",
+      "start": 3.12,
+      "end": 3.36
+     },
+     {
+      "text": "Banks.",
+      "start": 3.36,
+      "end": 3.9999998
+     },
+     {
+      "text": "I",
+      "start": 4.08,
+      "end": 4.24
+     },
+     {
+      "text": "know",
+      "start": 4.24,
+      "end": 4.4
+     },
+     {
+      "text": "for",
+      "start": 4.4,
+      "end": 4.64
+     },
+     {
+      "text": "sure,",
+      "start": 4.64,
+      "end": 4.7999997
+     },
+     {
+      "text": "because",
+      "start": 4.7999997,
+      "end": 5.12
+     },
+     {
+      "text": "I",
+      "start": 5.12,
+      "end": 5.2799997
+     },
+     {
+      "text": "was",
+      "start": 5.2799997,
+      "end": 5.44
+     },
+     {
+      "text": "driving",
+      "start": 5.44,
+      "end": 5.68
+     },
+     {
+      "text": "the",
+      "start": 5.68,
+      "end": 5.8399997
+     },
+     {
+      "text": "minivan.",
+      "start": 5.8399997,
+      "end": 6.56
+     },
+     {
+      "text": "It",
+      "start": 6.64,
+      "end": 6.7999997
+     },
+     {
+      "text": "was",
+      "start": 6.7999997,
+      "end": 6.96
+     },
+     {
+      "text": "sunny",
+      "start": 6.96,
+      "end": 7.2799997
+     },
+     {
+      "text": "almost",
+      "start": 7.2799997,
+      "end": 7.6
+     },
+     {
+      "text": "every",
+      "start": 7.6,
+      "end": 7.9199996
+     },
+     {
+      "text": "day.",
+      "start": 7.9199996,
+      "end": 8.08
+     },
+     {
+      "text": "When",
+      "start": 8.766874,
+      "end": 9.086875
+     },
+     {
+      "text": "the",
+      "start": 9.086875,
+      "end": 9.166875
+     },
+     {
+      "text": "minivan",
+      "start": 9.166875,
+      "end": 9.5668745
+     },
+     {
+      "text": "broke",
+      "start": 9.5668745,
+      "end": 9.966875
+     },
+     {
+      "text": "down",
+      "start": 9.966875,
+      "end": 10.126875
+     },
+     {
+      "text": "outside",
+      "start": 10.126875,
+      "end": 10.446875
+     },
+     {
+      "text": "the",
+      "start": 10.446875,
+      "end": 10.686874
+     },
+     {
+      "text": "gas",
+      "start": 10.686874,
+      "end": 10.926874
+     },
+     {
+      "text": "station,",
+      "start": 10.926874,
+      "end": 11.5668745
+     },
+     {
+      "text": "everybody",
+      "start": 11.5668745,
+      "end": 12.046875
+     },
+     {
+      "text": "panicked",
+      "start": 12.046875,
+      "end": 12.446875
+     },
+     {
+      "text": "except",
+      "start": 12.446875,
+      "end": 12.846874
+     },
+     {
+      "text": "me.",
+      "start": 12.846874,
+      "end": 13.406874
+     },
+     {
+      "text": "Also,",
+      "start": 13.806875,
+      "end": 14.526875
+     },
+     {
+      "text": "a",
+      "start": 14.606874,
+      "end": 14.846874
+     },
+     {
+      "text": "raccoon",
+      "start": 14.846874,
+      "end": 15.326875
+     },
+     {
+      "text": "rode",
+      "start": 15.326875,
+      "end": 15.5668745
+     },
+     {
+      "text": "in",
+      "start": 15.5668745,
+      "end": 15.726874
+     },
+     {
+      "text": "the",
+      "start": 15.726874,
+      "end": 15.806875
+     },
+     {
+      "text": "back",
+      "start": 15.806875,
+      "end": 15.966875
+     },
+     {
+      "text": "seat",
+      "start": 15.966875,
+      "end": 16.206875
+     },
+     {
+      "text": "for",
+      "start": 16.206875,
+      "end": 16.446875
+     },
+     {
+      "text": "about",
+      "start": 16.446875,
+      "end": 16.606874
+     },
+     {
+      "text": "an",
+      "start": 16.606874,
+      "end": 16.846874
+     },
+     {
+      "text": "hour.",
+      "start": 16.846874,
+      "end": 17.326874
+     },
+     {
+      "text": "Nobody",
+      "start": 17.726875,
+      "end": 18.046875
+     },
+     {
+      "text": "else",
+      "start": 18.046875,
+      "end": 18.366875
+     },
+     {
+      "text": "talks",
+      "start": 18.366875,
+      "end": 18.606874
+     },
+     {
+      "text": "about",
+      "start": 18.606874,
+      "end": 18.846874
+     },
+     {
+      "text": "the",
+      "start": 18.846874,
+      "end": 19.006874
+     },
+     {
+      "text": "raccoon.",
+      "start": 19.006874,
+      "end": 19.486874
+     }
+    ],
+    "transcript": "Everybody remembers that trip wrong. We went to the Outer Banks. I know for sure, because I was driving the minivan. It was sunny almost every day. When the minivan broke down outside the gas station, everybody panicked except me. Also, a raccoon rode in the back seat for about an hour. Nobody else talks about the raccoon."
+   }
+  ],
+  "topics": [
+   {
+    "id": "t0",
+    "title": "The Destination",
+    "status": "disputed",
+    "summary": "Mom and Dad remember heading to Myrtle Beach, but Uncle Mike is certain it was the Outer Banks.",
+    "narration": "First things first, where on earth were you all going?",
+    "narrationUrl": "/fixtures/1XI_Ikwd.mp3",
+    "claims": [
+     {
+      "id": "t0c0",
+      "witnessId": "mom",
+      "recordingId": "-_O3geeCVgs",
+      "quote": "We spent that summer at Myrtle Beach.",
+      "position": "Myrtle Beach",
+      "side": 1,
+      "start": 6.489999999999999,
+      "end": 9.129999,
+      "fromWord": 16,
+      "toWord": 22
+     },
+     {
+      "id": "t0c1",
+      "witnessId": "dad",
+      "recordingId": "-BA3oOD-ShE",
+      "quote": "We went to Myrtle Beach.",
+      "position": "Myrtle Beach",
+      "side": 1,
+      "start": 5.6899996999999995,
+      "end": 7.69,
+      "fromWord": 17,
+      "toWord": 21
+     },
+     {
+      "id": "t0c2",
+      "witnessId": "mike",
+      "recordingId": "MQlStIP1vtc",
+      "quote": "We went to the Outer Banks.",
+      "position": "Outer Banks",
+      "side": 2,
+      "start": 2.33,
+      "end": 4.249999799999999,
+      "fromWord": 5,
+      "toWord": 10
+     }
+    ]
+   },
+   {
+    "id": "t1",
+    "title": "The Weather",
+    "status": "disputed",
+    "summary": "Mom recalls a total washout, while Dad and Uncle Mike remember the sun shining.",
+    "narration": "Was it a week for umbrellas or sunglasses?",
+    "narrationUrl": "/fixtures/jBWv5CMj.mp3",
+    "claims": [
+     {
+      "id": "t1c0",
+      "witnessId": "mom",
+      "recordingId": "-_O3geeCVgs",
+      "quote": "It rained the entire week. I mean every single day.",
+      "position": "Rained every day",
+      "side": 1,
+      "start": 2.41,
+      "end": 6.65,
+      "fromWord": 6,
+      "toWord": 15
+     },
+     {
+      "id": "t1c1",
+      "witnessId": "dad",
+      "recordingId": "-BA3oOD-ShE",
+      "quote": "There wasn't a single drop of rain all week.",
+      "position": "No rain at all",
+      "side": 2,
+      "start": 2.97,
+      "end": 5.93,
+      "fromWord": 8,
+      "toWord": 16
+     },
+     {
+      "id": "t1c2",
+      "witnessId": "mike",
+      "recordingId": "MQlStIP1vtc",
+      "quote": "It was sunny almost every day.",
+      "position": "Mostly sunny",
+      "side": 2,
+      "start": 6.489999999999999,
+      "end": 8.33,
+      "fromWord": 21,
+      "toWord": 26
+     }
+    ]
+   },
+   {
+    "id": "t2",
+    "title": "Who Was Driving",
+    "status": "disputed",
+    "summary": "Mom says Dad was behind the wheel, but Uncle Mike claims he was the driver.",
+    "narration": "Let's settle who was actually in the driver's seat!",
+    "narrationUrl": "/fixtures/EnAFJ8d7.mp3",
+    "claims": [
+     {
+      "id": "t2c0",
+      "witnessId": "mom",
+      "recordingId": "-_O3geeCVgs",
+      "quote": "Your father was driving the whole way.",
+      "position": "Dad was driving",
+      "side": 1,
+      "start": 9.129999999999999,
+      "end": 11.29,
+      "fromWord": 23,
+      "toWord": 29
+     },
+     {
+      "id": "t2c1",
+      "witnessId": "mike",
+      "recordingId": "MQlStIP1vtc",
+      "quote": "I was driving the minivan.",
+      "position": "Uncle Mike was driving",
+      "side": 2,
+      "start": 4.97,
+      "end": 6.81,
+      "fromWord": 16,
+      "toWord": 20
+     }
+    ]
+   },
+   {
+    "id": "t3",
+    "title": "Asking for Directions",
+    "status": "disputed",
+    "summary": "Mom remembers a refusal to ask for help, but Dad says he asked three times.",
+    "narration": "Did we stop for help or just keep driving?",
+    "narrationUrl": "/fixtures/AMKdzn62.mp3",
+    "claims": [
+     {
+      "id": "t3c0",
+      "witnessId": "mom",
+      "recordingId": "-_O3geeCVgs",
+      "quote": "He refused to ask anyone for directions",
+      "position": "Refused to ask",
+      "side": 1,
+      "start": 11.390875,
+      "end": 14.270875,
+      "fromWord": 30,
+      "toWord": 36
+     },
+     {
+      "id": "t3c1",
+      "witnessId": "dad",
+      "recordingId": "-BA3oOD-ShE",
+      "quote": "I stopped and asked for directions three times",
+      "position": "Asked three times",
+      "side": 2,
+      "start": 7.369999999999999,
+      "end": 10.41,
+      "fromWord": 22,
+      "toWord": 29
+     }
+    ]
+   },
+   {
+    "id": "t5",
+    "title": "Who Stayed Calm",
+    "status": "disputed",
+    "summary": "Mom, Dad, and Uncle Mike each claim they were the only one who didn't panic.",
+    "narration": "Who was the real voice of reason during the breakdown?",
+    "narrationUrl": null,
+    "claims": [
+     {
+      "id": "t5c0",
+      "witnessId": "mom",
+      "recordingId": "-_O3geeCVgs",
+      "quote": "I was the only one who stayed calm.",
+      "position": "Mom stayed calm",
+      "side": 1,
+      "start": 19.950876,
+      "end": 22.008,
+      "fromWord": 54,
+      "toWord": 61
+     },
+     {
+      "id": "t5c1",
+      "witnessId": "dad",
+      "recordingId": "-BA3oOD-ShE",
+      "quote": "And I stayed completely calm.",
+      "position": "Dad stayed calm",
+      "side": 2,
+      "start": 16.980938000000002,
+      "end": 19.220938,
+      "fromWord": 50,
+      "toWord": 54
+     },
+     {
+      "id": "t5c2",
+      "witnessId": "mike",
+      "recordingId": "MQlStIP1vtc",
+      "quote": "everybody panicked except me.",
+      "position": "Uncle Mike stayed calm",
+      "side": 3,
+      "start": 11.4168745,
+      "end": 13.656874,
+      "fromWord": 36,
+      "toWord": 39
+     }
+    ]
+   },
+   {
+    "id": "t4",
+    "title": "The Breakdown Location",
+    "status": "agreed",
+    "summary": "Everyone agrees the minivan gave up the ghost right by a gas station.",
+    "narration": "At least we all agree on where the car died!",
+    "narrationUrl": null,
+    "claims": [
+     {
+      "id": "t4c0",
+      "witnessId": "mom",
+      "recordingId": "-_O3geeCVgs",
+      "quote": "the minivan broke down right outside a gas station.",
+      "position": "Outside a gas station",
+      "side": 0,
+      "start": 16.590875,
+      "end": 19.950874,
+      "fromWord": 45,
+      "toWord": 53
+     },
+     {
+      "id": "t4c1",
+      "witnessId": "dad",
+      "recordingId": "-BA3oOD-ShE",
+      "quote": "the minivan broke down outside a gas station",
+      "position": "Outside a gas station",
+      "side": 0,
+      "start": 12.900938,
+      "end": 15.620937,
+      "fromWord": 37,
+      "toWord": 44
+     },
+     {
+      "id": "t4c2",
+      "witnessId": "mike",
+      "recordingId": "MQlStIP1vtc",
+      "quote": "the minivan broke down outside the gas station",
+      "position": "Outside a gas station",
+      "side": 0,
+      "start": 8.936874999999999,
+      "end": 11.8168745,
+      "fromWord": 28,
+      "toWord": 35
+     }
+    ]
+   },
+   {
+    "id": "t6",
+    "title": "The Raccoon Guest",
+    "status": "solo",
+    "summary": "Uncle Mike is the only one who remembers a furry hitchhiker in the back seat.",
+    "narration": "Wait, did someone mention a wild animal?",
+    "narrationUrl": null,
+    "claims": [
+     {
+      "id": "t6c0",
+      "witnessId": "mike",
+      "recordingId": "MQlStIP1vtc",
+      "quote": "a raccoon rode in the back seat for about an hour.",
+      "position": "Raccoon in the car",
+      "side": 0,
+      "start": 14.456874,
+      "end": 17.576874,
+      "fromWord": 41,
+      "toWord": 51
+     }
+    ]
+   },
+   {
+    "id": "t7",
+    "title": "The Seagull Incident",
+    "status": "solo",
+    "summary": "Dad recalls Mom having a bit of a disagreement with a local bird.",
+    "narration": "Let's talk about this feathered confrontation.",
+    "narrationUrl": null,
+    "claims": [
+     {
+      "id": "t7c0",
+      "witnessId": "dad",
+      "recordingId": "-BA3oOD-ShE",
+      "quote": "Your mother was yelling at a seagull.",
+      "position": "Mom yelled at seagull",
+      "side": 0,
+      "start": 19.140937,
+      "end": 21.288,
+      "fromWord": 55,
+      "toWord": 61
+     }
+    ]
+   }
+  ],
+  "followUps": [
+   {
+    "id": "f1",
+    "witnessId": "mike",
+    "topicId": "t0",
+    "question": "Mike, Mom and Dad are both so sure about Myrtle Beach—what makes the Outer Banks stick out in your mind?",
+    "reason": "This helps determine if Mike is thinking of a completely different trip.",
+    "status": "open"
+   }
+  ],
+  "reel": {
+   "audioUrl": "/fixtures/reel-Mk-aynUi.mp3",
+   "segments": [
+    {
+     "start": 0,
+     "end": 5.366,
+     "topicId": "t0",
+     "claimId": null
+    },
+    {
+     "start": 5.366,
+     "end": 8.355998999999999,
+     "topicId": "t0",
+     "claimId": "t0c0"
+    },
+    {
+     "start": 8.355999,
+     "end": 10.7059993,
+     "topicId": "t0",
+     "claimId": "t0c1"
+    },
+    {
+     "start": 10.705999300000002,
+     "end": 12.975999100000001,
+     "topicId": "t0",
+     "claimId": "t0c2"
+    },
+    {
+     "start": 12.975999100000001,
+     "end": 16.181999100000002,
+     "topicId": "t1",
+     "claimId": null
+    },
+    {
+     "start": 16.181999100000002,
+     "end": 20.771999100000002,
+     "topicId": "t1",
+     "claimId": "t1c0"
+    },
+    {
+     "start": 20.771999100000002,
+     "end": 24.081999100000004,
+     "topicId": "t1",
+     "claimId": "t1c1"
+    },
+    {
+     "start": 24.0819991,
+     "end": 26.271999100000002,
+     "topicId": "t1",
+     "claimId": "t1c2"
+    },
+    {
+     "start": 26.271999100000002,
+     "end": 30.125999100000005,
+     "topicId": "t2",
+     "claimId": null
+    },
+    {
+     "start": 30.1259991,
+     "end": 32.6359991,
+     "topicId": "t2",
+     "claimId": "t2c0"
+    },
+    {
+     "start": 32.6359991,
+     "end": 34.8259991,
+     "topicId": "t2",
+     "claimId": "t2c1"
+    },
+    {
+     "start": 34.8259991,
+     "end": 37.911999099999996,
+     "topicId": "t3",
+     "claimId": null
+    },
+    {
+     "start": 37.911999099999996,
+     "end": 41.1419991,
+     "topicId": "t3",
+     "claimId": "t3c0"
+    },
+    {
+     "start": 41.1419991,
+     "end": 44.5319991,
+     "topicId": "t3",
+     "claimId": "t3c1"
+    }
+   ]
+  },
+  "rejectedQuotes": 0,
+  "log": [
+   {
+    "at": 1798540222274,
+    "text": "Compared 3 accounts and found 5 disagreements."
+   },
+   {
+    "at": 1798540222274,
+    "text": "Verified 18 quotes against the transcripts."
+   },
+   {
+    "at": 1798540222274,
+    "text": "Chose to ask Uncle Mike. This helps determine if Mike is thinking of a completely different trip."
+   }
+  ]
+ },
+ "after": {
+  "id": "sample",
+  "shareId": "iqaIhmhfThc6MQ0i",
+  "audioDir": "zbBQkf5404cbANnk",
+  "kind": "sample",
+  "title": "The Great Family Road Trip",
+  "prompt": "Tell everyone what happened on the family road trip.",
+  "createdAt": 1798540192118,
+  "expiresAt": null,
+  "status": "ready",
+  "stage": "",
+  "error": null,
+  "witnesses": [
+   {
+    "id": "mom",
+    "name": "Mom",
+    "token": "",
+    "isScripted": true
+   },
+   {
+    "id": "dad",
+    "name": "Dad",
+    "token": "",
+    "isScripted": true
+   },
+   {
+    "id": "mike",
+    "name": "Uncle Mike",
+    "token": "",
+    "isScripted": true
+   }
+  ],
+  "recordings": [
+   {
+    "id": "-_O3geeCVgs",
+    "witnessId": "mom",
+    "kind": "statement",
+    "audioUrl": "/fixtures/-_O3geeCVgs.mp3",
+    "duration": 22.008,
+    "peaks": [
+     0.02,
+     0.45,
+     1,
+     0.83,
+     0.62,
+     0.63,
+     0.35,
+     0.32,
+     0.4,
+     0.2,
+     0.23,
+     0.03,
+     0.01,
+     0.02,
+     0.47,
+     0.53,
+     0.64,
+     0.48,
+     0.35,
+     0.64,
+     0.36,
+     0.09,
+     0.03,
+     0.02,
+     0.01,
+     0.12,
+     0.82,
+     0.66,
+     0.48,
+     0.31,
+     0.62,
+     0.56,
+     0.4,
+     0.03,
+     0.02,
+     0.01,
+     0.34,
+     0.35,
+     0.47,
+     0.4,
+     0.53,
+     0.66,
+     0.49,
+     0.55,
+     0.4,
+     0.07,
+     0.02,
+     0.02,
+     0.01,
+     0.01,
+     0.01,
+     0.37,
+     0.86,
+     0.53,
+     0.35,
+     0.55,
+     0.52,
+     0.64,
+     0.62,
+     0.43,
+     0.04,
+     0.02,
+     0.01,
+     0.02,
+     0.55,
+     0.32,
+     0.36,
+     0.5,
+     0.14,
+     0.57,
+     0.53,
+     0.31,
+     0.63,
+     0.12,
+     0.12,
+     0.03,
+     0.01,
+     0.03,
+     0.73,
+     0.75,
+     0.88,
+     0.25,
+     0.25,
+     0.47,
+     0.67,
+     0.22,
+     0.02,
+     0.02,
+     0.02,
+     0.01,
+     0.57,
+     0.78,
+     0.84,
+     0.5,
+     0.4,
+     0.53,
+     0.35,
+     0.47,
+     0.63,
+     0.59,
+     0.47,
+     0.38,
+     0.46,
+     0.18,
+     0.11,
+     0.16,
+     0.03,
+     0.03,
+     0.01,
+     0.02,
+     0.78,
+     0.36,
+     0.55,
+     0.72,
+     0.65,
+     0.37,
+     0.42,
+     0.16,
+     0.5,
+     0.17
+    ],
+    "words": [
+     {
+      "text": "Oh,",
+      "start": 0.24,
+      "end": 0.64
+     },
+     {
+      "text": "I",
+      "start": 0.64,
+      "end": 0.71999997
+     },
+     {
+      "text": "remember",
+      "start": 0.71999997,
+      "end": 1.04
+     },
+     {
+      "text": "that",
+      "start": 1.04,
+      "end": 1.28
+     },
+     {
+      "text": "trip",
+      "start": 1.28,
+      "end": 1.52
+     },
+     {
+      "text": "perfectly.",
+      "start": 1.52,
+      "end": 2.32
+     },
+     {
+      "text": "It",
+      "start": 2.56,
+      "end": 2.8799999
+     },
+     {
+      "text": "rained",
+      "start": 2.8799999,
+      "end": 3.28
+     },
+     {
+      "text": "the",
+      "start": 3.28,
+      "end": 3.4399998
+     },
+     {
+      "text": "entire",
+      "start": 3.4399998,
+      "end": 3.76
+     },
+     {
+      "text": "week.",
+      "start": 3.76,
+      "end": 4.4
+     },
+     {
+      "text": "I",
+      "start": 4.72,
+      "end": 4.96
+     },
+     {
+      "text": "mean",
+      "start": 4.96,
+      "end": 5.2799997
+     },
+     {
+      "text": "every",
+      "start": 5.2799997,
+      "end": 5.44
+     },
+     {
+      "text": "single",
+      "start": 5.44,
+      "end": 5.7599998
+     },
+     {
+      "text": "day.",
+      "start": 5.7599998,
+      "end": 6.4
+     },
+     {
+      "text": "We",
+      "start": 6.64,
+      "end": 6.8799996
+     },
+     {
+      "text": "spent",
+      "start": 6.8799996,
+      "end": 7.12
+     },
+     {
+      "text": "that",
+      "start": 7.12,
+      "end": 7.3599997
+     },
+     {
+      "text": "summer",
+      "start": 7.3599997,
+      "end": 7.6
+     },
+     {
+      "text": "at",
+      "start": 7.6,
+      "end": 7.8399997
+     },
+     {
+      "text": "Myrtle",
+      "start": 7.8399997,
+      "end": 8.24
+     },
+     {
+      "text": "Beach.",
+      "start": 8.24,
+      "end": 8.879999
+     },
+     {
+      "text": "Your",
+      "start": 9.28,
+      "end": 9.599999
+     },
+     {
+      "text": "father",
+      "start": 9.599999,
+      "end": 9.84
+     },
+     {
+      "text": "was",
+      "start": 9.84,
+      "end": 10.08
+     },
+     {
+      "text": "driving",
+      "start": 10.08,
+      "end": 10.4
+     },
+     {
+      "text": "the",
+      "start": 10.4,
+      "end": 10.639999
+     },
+     {
+      "text": "whole",
+      "start": 10.639999,
+      "end": 10.8
+     },
+     {
+      "text": "way.",
+      "start": 10.8,
+      "end": 11.04
+     },
+     {
+      "text": "He",
+      "start": 11.540875,
+      "end": 11.860875
+     },
+     {
+      "text": "refused",
+      "start": 11.860875,
+      "end": 12.260876
+     },
+     {
+      "text": "to",
+      "start": 12.260876,
+      "end": 12.420876
+     },
+     {
+      "text": "ask",
+      "start": 12.420876,
+      "end": 12.660875
+     },
+     {
+      "text": "anyone",
+      "start": 12.660875,
+      "end": 12.980875
+     },
+     {
+      "text": "for",
+      "start": 12.980875,
+      "end": 13.220876
+     },
+     {
+      "text": "directions,",
+      "start": 13.220876,
+      "end": 14.020875
+     },
+     {
+      "text": "so",
+      "start": 14.180876,
+      "end": 14.420876
+     },
+     {
+      "text": "we",
+      "start": 14.420876,
+      "end": 14.580875
+     },
+     {
+      "text": "were",
+      "start": 14.580875,
+      "end": 14.740875
+     },
+     {
+      "text": "lost",
+      "start": 14.740875,
+      "end": 15.060875
+     },
+     {
+      "text": "for",
+      "start": 15.060875,
+      "end": 15.300876
+     },
+     {
+      "text": "three",
+      "start": 15.300876,
+      "end": 15.540875
+     },
+     {
+      "text": "hours.",
+      "start": 15.540875,
+      "end": 16.180876
+     },
+     {
+      "text": "Then",
+      "start": 16.500875,
+      "end": 16.740875
+     },
+     {
+      "text": "the",
+      "start": 16.740875,
+      "end": 16.900875
+     },
+     {
+      "text": "minivan",
+      "start": 16.900875,
+      "end": 17.380875
+     },
+     {
+      "text": "broke",
+      "start": 17.380875,
+      "end": 17.700874
+     },
+     {
+      "text": "down",
+      "start": 17.700874,
+      "end": 17.940876
+     },
+     {
+      "text": "right",
+      "start": 17.940876,
+      "end": 18.260876
+     },
+     {
+      "text": "outside",
+      "start": 18.260876,
+      "end": 18.580875
+     },
+     {
+      "text": "a",
+      "start": 18.580875,
+      "end": 18.820875
+     },
+     {
+      "text": "gas",
+      "start": 18.820875,
+      "end": 18.980875
+     },
+     {
+      "text": "station.",
+      "start": 18.980875,
+      "end": 19.700874
+     },
+     {
+      "text": "I",
+      "start": 20.100876,
+      "end": 20.340876
+     },
+     {
+      "text": "was",
+      "start": 20.340876,
+      "end": 20.500875
+     },
+     {
+      "text": "the",
+      "start": 20.500875,
+      "end": 20.660875
+     },
+     {
+      "text": "only",
+      "start": 20.660875,
+      "end": 20.900875
+     },
+     {
+      "text": "one",
+      "start": 20.900875,
+      "end": 21.060875
+     },
+     {
+      "text": "who",
+      "start": 21.060875,
+      "end": 21.300877
+     },
+     {
+      "text": "stayed",
+      "start": 21.300877,
+      "end": 21.540874
+     },
+     {
+      "text": "calm.",
+      "start": 21.540874,
+      "end": 21.940876
+     }
+    ],
+    "transcript": "Oh, I remember that trip perfectly. It rained the entire week. I mean every single day. We spent that summer at Myrtle Beach. Your father was driving the whole way. He refused to ask anyone for directions, so we were lost for three hours. Then the minivan broke down right outside a gas station. I was the only one who stayed calm."
+   },
+   {
+    "id": "-BA3oOD-ShE",
+    "witnessId": "dad",
+    "kind": "statement",
+    "audioUrl": "/fixtures/-BA3oOD-ShE.mp3",
+    "duration": 21.288,
+    "peaks": [
+     0.02,
+     0,
+     0.5,
+     0.54,
+     0.82,
+     0.21,
+     0.75,
+     0.8,
+     0.66,
+     0.79,
+     0.5,
+     0.79,
+     0.08,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.82,
+     0.81,
+     0.49,
+     0.72,
+     0.63,
+     0.89,
+     0.42,
+     0.6,
+     0.59,
+     0.62,
+     0.47,
+     0.03,
+     0,
+     0,
+     0,
+     0.46,
+     0.73,
+     0.53,
+     0.83,
+     0.59,
+     0.69,
+     0.05,
+     0.02,
+     0,
+     0.26,
+     0.24,
+     0.92,
+     0.35,
+     0.7,
+     0.16,
+     0.47,
+     0.7,
+     0.38,
+     0.25,
+     0.59,
+     0.63,
+     0.43,
+     0.09,
+     0,
+     0,
+     0.33,
+     1,
+     0.41,
+     0.71,
+     0.56,
+     0.58,
+     0.54,
+     0.77,
+     0.23,
+     0.01,
+     0,
+     0,
+     0,
+     0.69,
+     0.93,
+     0.57,
+     0.91,
+     0.82,
+     0.56,
+     0.82,
+     0.73,
+     0.69,
+     0.39,
+     0.72,
+     0.71,
+     0.57,
+     0.52,
+     0.28,
+     0.38,
+     0.73,
+     0.52,
+     0.47,
+     0.61,
+     0.63,
+     0.58,
+     0.1,
+     0,
+     0,
+     0.19,
+     0.53,
+     0.58,
+     0.61,
+     0.3,
+     0.5,
+     0.39,
+     0.6,
+     0.29,
+     0.04,
+     0,
+     0,
+     0,
+     0.7,
+     0.92,
+     0.63,
+     0.65,
+     0.95,
+     0.69,
+     0.61,
+     0.24,
+     0.53,
+     0.59,
+     0.02
+    ],
+    "words": [
+     {
+      "text": "That",
+      "start": 0.24,
+      "end": 0.56
+     },
+     {
+      "text": "was",
+      "start": 0.56,
+      "end": 0.71999997
+     },
+     {
+      "text": "the",
+      "start": 0.71999997,
+      "end": 0.88
+     },
+     {
+      "text": "best",
+      "start": 0.88,
+      "end": 1.12
+     },
+     {
+      "text": "vacation",
+      "start": 1.12,
+      "end": 1.52
+     },
+     {
+      "text": "we",
+      "start": 1.52,
+      "end": 1.76
+     },
+     {
+      "text": "ever",
+      "start": 1.76,
+      "end": 2
+     },
+     {
+      "text": "had.",
+      "start": 2,
+      "end": 2.56
+     },
+     {
+      "text": "There",
+      "start": 3.12,
+      "end": 3.36
+     },
+     {
+      "text": "wasn't",
+      "start": 3.36,
+      "end": 3.6799998
+     },
+     {
+      "text": "a",
+      "start": 3.6799998,
+      "end": 3.84
+     },
+     {
+      "text": "single",
+      "start": 3.84,
+      "end": 4.08
+     },
+     {
+      "text": "drop",
+      "start": 4.08,
+      "end": 4.4
+     },
+     {
+      "text": "of",
+      "start": 4.4,
+      "end": 4.56
+     },
+     {
+      "text": "rain",
+      "start": 4.56,
+      "end": 4.7999997
+     },
+     {
+      "text": "all",
+      "start": 4.7999997,
+      "end": 5.12
+     },
+     {
+      "text": "week.",
+      "start": 5.12,
+      "end": 5.68
+     },
+     {
+      "text": "We",
+      "start": 5.8399997,
+      "end": 6.08
+     },
+     {
+      "text": "went",
+      "start": 6.08,
+      "end": 6.24
+     },
+     {
+      "text": "to",
+      "start": 6.24,
+      "end": 6.3999996
+     },
+     {
+      "text": "Myrtle",
+      "start": 6.3999996,
+      "end": 6.7999997
+     },
+     {
+      "text": "Beach.",
+      "start": 6.7999997,
+      "end": 7.44
+     },
+     {
+      "text": "I",
+      "start": 7.52,
+      "end": 7.7599998
+     },
+     {
+      "text": "stopped",
+      "start": 7.7599998,
+      "end": 8.08
+     },
+     {
+      "text": "and",
+      "start": 8.08,
+      "end": 8.32
+     },
+     {
+      "text": "asked",
+      "start": 8.32,
+      "end": 8.559999
+     },
+     {
+      "text": "for",
+      "start": 8.559999,
+      "end": 8.72
+     },
+     {
+      "text": "directions",
+      "start": 8.72,
+      "end": 9.2
+     },
+     {
+      "text": "three",
+      "start": 9.2,
+      "end": 9.5199995
+     },
+     {
+      "text": "times,",
+      "start": 9.5199995,
+      "end": 10.16
+     },
+     {
+      "text": "and",
+      "start": 10.4,
+      "end": 10.559999
+     },
+     {
+      "text": "all",
+      "start": 10.559999,
+      "end": 10.8
+     },
+     {
+      "text": "three",
+      "start": 10.8,
+      "end": 11.04
+     },
+     {
+      "text": "people",
+      "start": 11.04,
+      "end": 11.36
+     },
+     {
+      "text": "were",
+      "start": 11.36,
+      "end": 11.599999
+     },
+     {
+      "text": "wrong.",
+      "start": 11.599999,
+      "end": 11.92
+     },
+     {
+      "text": "Yes,",
+      "start": 12.570937,
+      "end": 13.050938
+     },
+     {
+      "text": "the",
+      "start": 13.050938,
+      "end": 13.2109375
+     },
+     {
+      "text": "minivan",
+      "start": 13.2109375,
+      "end": 13.610937
+     },
+     {
+      "text": "broke",
+      "start": 13.610937,
+      "end": 13.930938
+     },
+     {
+      "text": "down",
+      "start": 13.930938,
+      "end": 14.170938
+     },
+     {
+      "text": "outside",
+      "start": 14.170938,
+      "end": 14.570937
+     },
+     {
+      "text": "a",
+      "start": 14.570937,
+      "end": 14.730938
+     },
+     {
+      "text": "gas",
+      "start": 14.730938,
+      "end": 14.970938
+     },
+     {
+      "text": "station,",
+      "start": 14.970938,
+      "end": 15.370937
+     },
+     {
+      "text": "which",
+      "start": 15.370937,
+      "end": 15.450937
+     },
+     {
+      "text": "I",
+      "start": 15.450937,
+      "end": 15.690937
+     },
+     {
+      "text": "admit",
+      "start": 15.690937,
+      "end": 15.930938
+     },
+     {
+      "text": "was",
+      "start": 15.930938,
+      "end": 16.170937
+     },
+     {
+      "text": "ironic.",
+      "start": 16.170937,
+      "end": 16.970938
+     },
+     {
+      "text": "And",
+      "start": 17.130938,
+      "end": 17.290937
+     },
+     {
+      "text": "I",
+      "start": 17.290937,
+      "end": 17.450937
+     },
+     {
+      "text": "stayed",
+      "start": 17.450937,
+      "end": 17.770937
+     },
+     {
+      "text": "completely",
+      "start": 17.770937,
+      "end": 18.330936
+     },
+     {
+      "text": "calm.",
+      "start": 18.330936,
+      "end": 18.970938
+     },
+     {
+      "text": "Your",
+      "start": 19.290937,
+      "end": 19.610937
+     },
+     {
+      "text": "mother",
+      "start": 19.610937,
+      "end": 19.850937
+     },
+     {
+      "text": "was",
+      "start": 19.850937,
+      "end": 20.090937
+     },
+     {
+      "text": "yelling",
+      "start": 20.090937,
+      "end": 20.490936
+     },
+     {
+      "text": "at",
+      "start": 20.490936,
+      "end": 20.650936
+     },
+     {
+      "text": "a",
+      "start": 20.650936,
+      "end": 20.810936
+     },
+     {
+      "text": "seagull.",
+      "start": 20.810936,
+      "end": 21.210938
+     }
+    ],
+    "transcript": "That was the best vacation we ever had. There wasn't a single drop of rain all week. We went to Myrtle Beach. I stopped and asked for directions three times, and all three people were wrong. Yes, the minivan broke down outside a gas station, which I admit was ironic. And I stayed completely calm. Your mother was yelling at a seagull."
+   },
+   {
+    "id": "MQlStIP1vtc",
+    "witnessId": "mike",
+    "kind": "statement",
+    "audioUrl": "/fixtures/MQlStIP1vtc.mp3",
+    "duration": 19.584,
+    "peaks": [
+     0,
+     0,
+     0.01,
+     0.88,
+     0.92,
+     1,
+     0.47,
+     0.38,
+     0.2,
+     0.19,
+     0.2,
+     0.21,
+     0.2,
+     0.01,
+     0,
+     0.43,
+     0.47,
+     0.38,
+     0.57,
+     0.27,
+     0.26,
+     0.11,
+     0.01,
+     0,
+     0,
+     0.64,
+     0.82,
+     0.28,
+     0.51,
+     0.27,
+     0.28,
+     0.46,
+     0.33,
+     0.49,
+     0.37,
+     0.45,
+     0.35,
+     0.18,
+     0.09,
+     0,
+     0.01,
+     0.53,
+     0.36,
+     0.74,
+     0.54,
+     0.3,
+     0.39,
+     0.31,
+     0.37,
+     0.14,
+     0,
+     0,
+     0,
+     0,
+     0.28,
+     0.63,
+     0.69,
+     0.65,
+     0.34,
+     0.5,
+     0.39,
+     0.45,
+     0.23,
+     0.43,
+     0.24,
+     0.57,
+     0.2,
+     0.2,
+     0.2,
+     0.01,
+     0.01,
+     0.79,
+     0.72,
+     0.5,
+     0.54,
+     0.31,
+     0.17,
+     0.23,
+     0.33,
+     0.2,
+     0,
+     0,
+     0,
+     0,
+     0.18,
+     0.89,
+     0.55,
+     0.28,
+     0,
+     0,
+     0.43,
+     0.6,
+     0.62,
+     0.69,
+     0.55,
+     0.36,
+     0.42,
+     0.17,
+     0.37,
+     0.2,
+     0.3,
+     0.32,
+     0.42,
+     0.2,
+     0,
+     0,
+     0,
+     0.01,
+     0.27,
+     0.71,
+     0.94,
+     0.4,
+     0.67,
+     0.24,
+     0.31,
+     0.24,
+     0.31,
+     0.25,
+     0.2,
+     0
+    ],
+    "words": [
+     {
+      "text": "Everybody",
+      "start": 0.56,
+      "end": 1.04
+     },
+     {
+      "text": "remembers",
+      "start": 1.04,
+      "end": 1.4399999
+     },
+     {
+      "text": "that",
+      "start": 1.4399999,
+      "end": 1.68
+     },
+     {
+      "text": "trip",
+      "start": 1.68,
+      "end": 1.92
+     },
+     {
+      "text": "wrong.",
+      "start": 1.92,
+      "end": 2.48
+     },
+     {
+      "text": "We",
+      "start": 2.48,
+      "end": 2.6399999
+     },
+     {
+      "text": "went",
+      "start": 2.6399999,
+      "end": 2.8799999
+     },
+     {
+      "text": "to",
+      "start": 2.8799999,
+      "end": 2.96
+     },
+     {
+      "text": "the",
+      "start": 2.96,
+      "end": 3.12
+     },
+     {
+      "text": "Outer",
+      "start": 3.12,
+      "end": 3.36
+     },
+     {
+      "text": "Banks.",
+      "start": 3.36,
+      "end": 3.9999998
+     },
+     {
+      "text": "I",
+      "start": 4.08,
+      "end": 4.24
+     },
+     {
+      "text": "know",
+      "start": 4.24,
+      "end": 4.4
+     },
+     {
+      "text": "for",
+      "start": 4.4,
+      "end": 4.64
+     },
+     {
+      "text": "sure,",
+      "start": 4.64,
+      "end": 4.7999997
+     },
+     {
+      "text": "because",
+      "start": 4.7999997,
+      "end": 5.12
+     },
+     {
+      "text": "I",
+      "start": 5.12,
+      "end": 5.2799997
+     },
+     {
+      "text": "was",
+      "start": 5.2799997,
+      "end": 5.44
+     },
+     {
+      "text": "driving",
+      "start": 5.44,
+      "end": 5.68
+     },
+     {
+      "text": "the",
+      "start": 5.68,
+      "end": 5.8399997
+     },
+     {
+      "text": "minivan.",
+      "start": 5.8399997,
+      "end": 6.56
+     },
+     {
+      "text": "It",
+      "start": 6.64,
+      "end": 6.7999997
+     },
+     {
+      "text": "was",
+      "start": 6.7999997,
+      "end": 6.96
+     },
+     {
+      "text": "sunny",
+      "start": 6.96,
+      "end": 7.2799997
+     },
+     {
+      "text": "almost",
+      "start": 7.2799997,
+      "end": 7.6
+     },
+     {
+      "text": "every",
+      "start": 7.6,
+      "end": 7.9199996
+     },
+     {
+      "text": "day.",
+      "start": 7.9199996,
+      "end": 8.08
+     },
+     {
+      "text": "When",
+      "start": 8.766874,
+      "end": 9.086875
+     },
+     {
+      "text": "the",
+      "start": 9.086875,
+      "end": 9.166875
+     },
+     {
+      "text": "minivan",
+      "start": 9.166875,
+      "end": 9.5668745
+     },
+     {
+      "text": "broke",
+      "start": 9.5668745,
+      "end": 9.966875
+     },
+     {
+      "text": "down",
+      "start": 9.966875,
+      "end": 10.126875
+     },
+     {
+      "text": "outside",
+      "start": 10.126875,
+      "end": 10.446875
+     },
+     {
+      "text": "the",
+      "start": 10.446875,
+      "end": 10.686874
+     },
+     {
+      "text": "gas",
+      "start": 10.686874,
+      "end": 10.926874
+     },
+     {
+      "text": "station,",
+      "start": 10.926874,
+      "end": 11.5668745
+     },
+     {
+      "text": "everybody",
+      "start": 11.5668745,
+      "end": 12.046875
+     },
+     {
+      "text": "panicked",
+      "start": 12.046875,
+      "end": 12.446875
+     },
+     {
+      "text": "except",
+      "start": 12.446875,
+      "end": 12.846874
+     },
+     {
+      "text": "me.",
+      "start": 12.846874,
+      "end": 13.406874
+     },
+     {
+      "text": "Also,",
+      "start": 13.806875,
+      "end": 14.526875
+     },
+     {
+      "text": "a",
+      "start": 14.606874,
+      "end": 14.846874
+     },
+     {
+      "text": "raccoon",
+      "start": 14.846874,
+      "end": 15.326875
+     },
+     {
+      "text": "rode",
+      "start": 15.326875,
+      "end": 15.5668745
+     },
+     {
+      "text": "in",
+      "start": 15.5668745,
+      "end": 15.726874
+     },
+     {
+      "text": "the",
+      "start": 15.726874,
+      "end": 15.806875
+     },
+     {
+      "text": "back",
+      "start": 15.806875,
+      "end": 15.966875
+     },
+     {
+      "text": "seat",
+      "start": 15.966875,
+      "end": 16.206875
+     },
+     {
+      "text": "for",
+      "start": 16.206875,
+      "end": 16.446875
+     },
+     {
+      "text": "about",
+      "start": 16.446875,
+      "end": 16.606874
+     },
+     {
+      "text": "an",
+      "start": 16.606874,
+      "end": 16.846874
+     },
+     {
+      "text": "hour.",
+      "start": 16.846874,
+      "end": 17.326874
+     },
+     {
+      "text": "Nobody",
+      "start": 17.726875,
+      "end": 18.046875
+     },
+     {
+      "text": "else",
+      "start": 18.046875,
+      "end": 18.366875
+     },
+     {
+      "text": "talks",
+      "start": 18.366875,
+      "end": 18.606874
+     },
+     {
+      "text": "about",
+      "start": 18.606874,
+      "end": 18.846874
+     },
+     {
+      "text": "the",
+      "start": 18.846874,
+      "end": 19.006874
+     },
+     {
+      "text": "raccoon.",
+      "start": 19.006874,
+      "end": 19.486874
+     }
+    ],
+    "transcript": "Everybody remembers that trip wrong. We went to the Outer Banks. I know for sure, because I was driving the minivan. It was sunny almost every day. When the minivan broke down outside the gas station, everybody panicked except me. Also, a raccoon rode in the back seat for about an hour. Nobody else talks about the raccoon."
+   },
+   {
+    "id": "6_ecQfGKgTU",
+    "witnessId": "mike",
+    "kind": "answer",
+    "audioUrl": "/fixtures/6_ecQfGKgTU.mp3",
+    "duration": 10.656,
+    "peaks": [
+     0.01,
+     0,
+     0,
+     0.49,
+     0.41,
+     0.71,
+     0.08,
+     0.37,
+     0.14,
+     0.05,
+     0,
+     0.01,
+     0.01,
+     0,
+     0.41,
+     0.97,
+     0.74,
+     0.82,
+     0.84,
+     1,
+     0.76,
+     0.58,
+     0.77,
+     0.63,
+     0.03,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.48,
+     0.55,
+     0.19,
+     0.21,
+     0.52,
+     0.44,
+     0.14,
+     0.38,
+     0.26,
+     0.02,
+     0.03,
+     0.01,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.01,
+     0.74,
+     0.85,
+     0.21,
+     0.61,
+     0.08,
+     0.35,
+     0.55,
+     0.68,
+     0.4,
+     0.42,
+     0.11,
+     0.07,
+     0.54,
+     0.25,
+     0.54,
+     0.05,
+     0.4,
+     0.01,
+     0.32,
+     0.4,
+     0.18,
+     0.02,
+     0.41,
+     0.33,
+     0.22,
+     0.07,
+     0,
+     0.01,
+     0,
+     0,
+     0.63,
+     1,
+     1,
+     0.46,
+     0.05,
+     0.6,
+     0.43,
+     0.04,
+     0.01,
+     0,
+     0,
+     0,
+     0.5,
+     0.61,
+     0.03,
+     0.6,
+     0.66,
+     0.05,
+     0.12,
+     0.37,
+     0.16,
+     0.01,
+     0.41,
+     0.47,
+     0.46,
+     0.48,
+     0.33,
+     0.33,
+     0.19,
+     0.09,
+     0.29,
+     0.33,
+     0.01,
+     0.13,
+     0.18,
+     0.12,
+     0.17,
+     0.02,
+     0,
+     0,
+     0
+    ],
+    "words": [
+     {
+      "text": "Okay,",
+      "start": 0.16,
+      "end": 0.71999997
+     },
+     {
+      "text": "fine.",
+      "start": 0.71999997,
+      "end": 1.1999999
+     },
+     {
+      "text": "Mom",
+      "start": 1.1999999,
+      "end": 1.52
+     },
+     {
+      "text": "and",
+      "start": 1.52,
+      "end": 1.68
+     },
+     {
+      "text": "Dad",
+      "start": 1.68,
+      "end": 1.92
+     },
+     {
+      "text": "are",
+      "start": 1.92,
+      "end": 2.08
+     },
+     {
+      "text": "right,",
+      "start": 2.08,
+      "end": 2.6399999
+     },
+     {
+      "text": "it",
+      "start": 2.72,
+      "end": 2.8799999
+     },
+     {
+      "text": "was",
+      "start": 2.8799999,
+      "end": 3.04
+     },
+     {
+      "text": "Myrtle",
+      "start": 3.04,
+      "end": 3.4399998
+     },
+     {
+      "text": "Beach.",
+      "start": 3.4399998,
+      "end": 4.08
+     },
+     {
+      "text": "I",
+      "start": 4.3199997,
+      "end": 4.48
+     },
+     {
+      "text": "was",
+      "start": 4.48,
+      "end": 4.64
+     },
+     {
+      "text": "mixing",
+      "start": 4.64,
+      "end": 4.96
+     },
+     {
+      "text": "it",
+      "start": 4.96,
+      "end": 5.12
+     },
+     {
+      "text": "up",
+      "start": 5.12,
+      "end": 5.2
+     },
+     {
+      "text": "with",
+      "start": 5.2,
+      "end": 5.3599997
+     },
+     {
+      "text": "the",
+      "start": 5.3599997,
+      "end": 5.44
+     },
+     {
+      "text": "trip",
+      "start": 5.44,
+      "end": 5.68
+     },
+     {
+      "text": "I",
+      "start": 5.68,
+      "end": 5.8399997
+     },
+     {
+      "text": "took",
+      "start": 5.8399997,
+      "end": 6
+     },
+     {
+      "text": "the",
+      "start": 6,
+      "end": 6.24
+     },
+     {
+      "text": "next",
+      "start": 6.24,
+      "end": 6.3999996
+     },
+     {
+      "text": "summer.",
+      "start": 6.3999996,
+      "end": 6.96
+     },
+     {
+      "text": "In",
+      "start": 7.04,
+      "end": 7.2
+     },
+     {
+      "text": "my",
+      "start": 7.2,
+      "end": 7.44
+     },
+     {
+      "text": "defense,",
+      "start": 7.44,
+      "end": 8.08
+     },
+     {
+      "text": "both",
+      "start": 8.08,
+      "end": 8.4
+     },
+     {
+      "text": "places",
+      "start": 8.4,
+      "end": 8.72
+     },
+     {
+      "text": "had",
+      "start": 8.72,
+      "end": 8.96
+     },
+     {
+      "text": "sand",
+      "start": 8.96,
+      "end": 9.28
+     },
+     {
+      "text": "and",
+      "start": 9.28,
+      "end": 9.5199995
+     },
+     {
+      "text": "overpriced",
+      "start": 9.5199995,
+      "end": 10
+     },
+     {
+      "text": "t-shirts.",
+      "start": 10.24,
+      "end": 10.48
+     }
+    ],
+    "transcript": "Okay, fine. Mom and Dad are right, it was Myrtle Beach. I was mixing it up with the trip I took the next summer. In my defense, both places had sand and overpriced t-shirts."
+   }
+  ],
+  "topics": [
+   {
+    "id": "t0",
+    "title": "The Destination",
+    "status": "settled",
+    "summary": "Mom and Dad remember heading to Myrtle Beach, but Uncle Mike is certain it was the Outer Banks.",
+    "narration": "First things first, where on earth were you all going?",
+    "narrationUrl": "/fixtures/1XI_Ikwd.mp3",
+    "claims": [
+     {
+      "id": "t0c0",
+      "witnessId": "mom",
+      "recordingId": "-_O3geeCVgs",
+      "quote": "We spent that summer at Myrtle Beach.",
+      "position": "Myrtle Beach",
+      "side": 1,
+      "start": 6.489999999999999,
+      "end": 9.129999,
+      "fromWord": 16,
+      "toWord": 22
+     },
+     {
+      "id": "t0c1",
+      "witnessId": "dad",
+      "recordingId": "-BA3oOD-ShE",
+      "quote": "We went to Myrtle Beach.",
+      "position": "Myrtle Beach",
+      "side": 1,
+      "start": 5.6899996999999995,
+      "end": 7.69,
+      "fromWord": 17,
+      "toWord": 21
+     },
+     {
+      "id": "f1a",
+      "witnessId": "mike",
+      "recordingId": "6_ecQfGKgTU",
+      "quote": "Mom and Dad are right, it was Myrtle Beach.",
+      "position": "Now agrees with Mom",
+      "side": 1,
+      "start": 1.0499999,
+      "end": 4.33,
+      "fromWord": 2,
+      "toWord": 10
+     }
+    ],
+    "resolution": "Uncle Mike admitted that he was wrong and agreed with Mom and Dad about Myrtle Beach."
+   },
+   {
+    "id": "t1",
+    "title": "The Weather",
+    "status": "disputed",
+    "summary": "Mom recalls a total washout, while Dad and Uncle Mike remember the sun shining.",
+    "narration": "Was it a week for umbrellas or sunglasses?",
+    "narrationUrl": "/fixtures/jBWv5CMj.mp3",
+    "claims": [
+     {
+      "id": "t1c0",
+      "witnessId": "mom",
+      "recordingId": "-_O3geeCVgs",
+      "quote": "It rained the entire week. I mean every single day.",
+      "position": "Rained every day",
+      "side": 1,
+      "start": 2.41,
+      "end": 6.65,
+      "fromWord": 6,
+      "toWord": 15
+     },
+     {
+      "id": "t1c1",
+      "witnessId": "dad",
+      "recordingId": "-BA3oOD-ShE",
+      "quote": "There wasn't a single drop of rain all week.",
+      "position": "No rain at all",
+      "side": 2,
+      "start": 2.97,
+      "end": 5.93,
+      "fromWord": 8,
+      "toWord": 16
+     },
+     {
+      "id": "t1c2",
+      "witnessId": "mike",
+      "recordingId": "MQlStIP1vtc",
+      "quote": "It was sunny almost every day.",
+      "position": "Mostly sunny",
+      "side": 2,
+      "start": 6.489999999999999,
+      "end": 8.33,
+      "fromWord": 21,
+      "toWord": 26
+     }
+    ]
+   },
+   {
+    "id": "t2",
+    "title": "Who Was Driving",
+    "status": "disputed",
+    "summary": "Mom says Dad was behind the wheel, but Uncle Mike claims he was the driver.",
+    "narration": "Let's settle who was actually in the driver's seat!",
+    "narrationUrl": "/fixtures/EnAFJ8d7.mp3",
+    "claims": [
+     {
+      "id": "t2c0",
+      "witnessId": "mom",
+      "recordingId": "-_O3geeCVgs",
+      "quote": "Your father was driving the whole way.",
+      "position": "Dad was driving",
+      "side": 1,
+      "start": 9.129999999999999,
+      "end": 11.29,
+      "fromWord": 23,
+      "toWord": 29
+     },
+     {
+      "id": "t2c1",
+      "witnessId": "mike",
+      "recordingId": "MQlStIP1vtc",
+      "quote": "I was driving the minivan.",
+      "position": "Uncle Mike was driving",
+      "side": 2,
+      "start": 4.97,
+      "end": 6.81,
+      "fromWord": 16,
+      "toWord": 20
+     }
+    ]
+   },
+   {
+    "id": "t3",
+    "title": "Asking for Directions",
+    "status": "disputed",
+    "summary": "Mom remembers a refusal to ask for help, but Dad says he asked three times.",
+    "narration": "Did we stop for help or just keep driving?",
+    "narrationUrl": "/fixtures/AMKdzn62.mp3",
+    "claims": [
+     {
+      "id": "t3c0",
+      "witnessId": "mom",
+      "recordingId": "-_O3geeCVgs",
+      "quote": "He refused to ask anyone for directions",
+      "position": "Refused to ask",
+      "side": 1,
+      "start": 11.390875,
+      "end": 14.270875,
+      "fromWord": 30,
+      "toWord": 36
+     },
+     {
+      "id": "t3c1",
+      "witnessId": "dad",
+      "recordingId": "-BA3oOD-ShE",
+      "quote": "I stopped and asked for directions three times",
+      "position": "Asked three times",
+      "side": 2,
+      "start": 7.369999999999999,
+      "end": 10.41,
+      "fromWord": 22,
+      "toWord": 29
+     }
+    ]
+   },
+   {
+    "id": "t5",
+    "title": "Who Stayed Calm",
+    "status": "disputed",
+    "summary": "Mom, Dad, and Uncle Mike each claim they were the only one who didn't panic.",
+    "narration": "Who was the real voice of reason during the breakdown?",
+    "narrationUrl": "/fixtures/n2P3qZ_K.mp3",
+    "claims": [
+     {
+      "id": "t5c0",
+      "witnessId": "mom",
+      "recordingId": "-_O3geeCVgs",
+      "quote": "I was the only one who stayed calm.",
+      "position": "Mom stayed calm",
+      "side": 1,
+      "start": 19.950876,
+      "end": 22.008,
+      "fromWord": 54,
+      "toWord": 61
+     },
+     {
+      "id": "t5c1",
+      "witnessId": "dad",
+      "recordingId": "-BA3oOD-ShE",
+      "quote": "And I stayed completely calm.",
+      "position": "Dad stayed calm",
+      "side": 2,
+      "start": 16.980938000000002,
+      "end": 19.220938,
+      "fromWord": 50,
+      "toWord": 54
+     },
+     {
+      "id": "t5c2",
+      "witnessId": "mike",
+      "recordingId": "MQlStIP1vtc",
+      "quote": "everybody panicked except me.",
+      "position": "Uncle Mike stayed calm",
+      "side": 3,
+      "start": 11.4168745,
+      "end": 13.656874,
+      "fromWord": 36,
+      "toWord": 39
+     }
+    ]
+   },
+   {
+    "id": "t4",
+    "title": "The Breakdown Location",
+    "status": "agreed",
+    "summary": "Everyone agrees the minivan gave up the ghost right by a gas station.",
+    "narration": "At least we all agree on where the car died!",
+    "narrationUrl": null,
+    "claims": [
+     {
+      "id": "t4c0",
+      "witnessId": "mom",
+      "recordingId": "-_O3geeCVgs",
+      "quote": "the minivan broke down right outside a gas station.",
+      "position": "Outside a gas station",
+      "side": 0,
+      "start": 16.590875,
+      "end": 19.950874,
+      "fromWord": 45,
+      "toWord": 53
+     },
+     {
+      "id": "t4c1",
+      "witnessId": "dad",
+      "recordingId": "-BA3oOD-ShE",
+      "quote": "the minivan broke down outside a gas station",
+      "position": "Outside a gas station",
+      "side": 0,
+      "start": 12.900938,
+      "end": 15.620937,
+      "fromWord": 37,
+      "toWord": 44
+     },
+     {
+      "id": "t4c2",
+      "witnessId": "mike",
+      "recordingId": "MQlStIP1vtc",
+      "quote": "the minivan broke down outside the gas station",
+      "position": "Outside a gas station",
+      "side": 0,
+      "start": 8.936874999999999,
+      "end": 11.8168745,
+      "fromWord": 28,
+      "toWord": 35
+     }
+    ]
+   },
+   {
+    "id": "t6",
+    "title": "The Raccoon Guest",
+    "status": "solo",
+    "summary": "Uncle Mike is the only one who remembers a furry hitchhiker in the back seat.",
+    "narration": "Wait, did someone mention a wild animal?",
+    "narrationUrl": null,
+    "claims": [
+     {
+      "id": "t6c0",
+      "witnessId": "mike",
+      "recordingId": "MQlStIP1vtc",
+      "quote": "a raccoon rode in the back seat for about an hour.",
+      "position": "Raccoon in the car",
+      "side": 0,
+      "start": 14.456874,
+      "end": 17.576874,
+      "fromWord": 41,
+      "toWord": 51
+     }
+    ]
+   },
+   {
+    "id": "t7",
+    "title": "The Seagull Incident",
+    "status": "solo",
+    "summary": "Dad recalls Mom having a bit of a disagreement with a local bird.",
+    "narration": "Let's talk about this feathered confrontation.",
+    "narrationUrl": null,
+    "claims": [
+     {
+      "id": "t7c0",
+      "witnessId": "dad",
+      "recordingId": "-BA3oOD-ShE",
+      "quote": "Your mother was yelling at a seagull.",
+      "position": "Mom yelled at seagull",
+      "side": 0,
+      "start": 19.140937,
+      "end": 21.288,
+      "fromWord": 55,
+      "toWord": 61
+     }
+    ]
+   }
+  ],
+  "followUps": [
+   {
+    "id": "f1",
+    "witnessId": "mike",
+    "topicId": "t0",
+    "question": "Mike, Mom and Dad are both so sure about Myrtle Beach—what makes the Outer Banks stick out in your mind?",
+    "reason": "This helps determine if Mike is thinking of a completely different trip.",
+    "status": "answered",
+    "answerRecordingId": "6_ecQfGKgTU",
+    "outcome": "Uncle Mike admitted that he was wrong and agreed with Mom and Dad about Myrtle Beach."
+   }
+  ],
+  "reel": {
+   "audioUrl": "/fixtures/reel-E2jeekkO.mp3",
+   "segments": [
+    {
+     "start": 0,
+     "end": 3.206,
+     "topicId": "t1",
+     "claimId": null
+    },
+    {
+     "start": 3.206,
+     "end": 7.795999999999999,
+     "topicId": "t1",
+     "claimId": "t1c0"
+    },
+    {
+     "start": 7.795999999999999,
+     "end": 11.105999999999998,
+     "topicId": "t1",
+     "claimId": "t1c1"
+    },
+    {
+     "start": 11.105999999999998,
+     "end": 13.295999999999998,
+     "topicId": "t1",
+     "claimId": "t1c2"
+    },
+    {
+     "start": 13.296,
+     "end": 17.150000000000002,
+     "topicId": "t2",
+     "claimId": null
+    },
+    {
+     "start": 17.15,
+     "end": 19.66,
+     "topicId": "t2",
+     "claimId": "t2c0"
+    },
+    {
+     "start": 19.66,
+     "end": 21.85,
+     "topicId": "t2",
+     "claimId": "t2c1"
+    },
+    {
+     "start": 21.85,
+     "end": 24.936000000000003,
+     "topicId": "t3",
+     "claimId": null
+    },
+    {
+     "start": 24.936,
+     "end": 28.166000000000004,
+     "topicId": "t3",
+     "claimId": "t3c0"
+    },
+    {
+     "start": 28.166,
+     "end": 31.556000000000004,
+     "topicId": "t3",
+     "claimId": "t3c1"
+    },
+    {
+     "start": 31.556,
+     "end": 34.954,
+     "topicId": "t5",
+     "claimId": null
+    },
+    {
+     "start": 34.954,
+     "end": 37.361124,
+     "topicId": "t5",
+     "claimId": "t5c0"
+    },
+    {
+     "start": 37.361124,
+     "end": 39.951124,
+     "topicId": "t5",
+     "claimId": "t5c1"
+    },
+    {
+     "start": 39.95112399999999,
+     "end": 42.54112349999999,
+     "topicId": "t5",
+     "claimId": "t5c2"
+    }
+   ]
+  },
+  "rejectedQuotes": 0,
+  "log": [
+   {
+    "at": 1798540222274,
+    "text": "Compared 3 accounts and found 5 disagreements."
+   },
+   {
+    "at": 1798540222274,
+    "text": "Verified 18 quotes against the transcripts."
+   },
+   {
+    "at": 1798540222274,
+    "text": "Chose to ask Uncle Mike. This helps determine if Mike is thinking of a completely different trip."
+   },
+   {
+    "at": 1798540228379,
+    "text": "Revisited the story after Uncle Mike answered. Uncle Mike admitted that he was wrong and agreed with Mom and Dad about Myrtle Beach."
+   },
+   {
+    "at": 1798540228379,
+    "text": "Marked \"The Destination\" as settled."
+   }
+  ]
+ }
+}
